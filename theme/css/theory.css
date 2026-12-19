@@ -137,6 +137,8 @@ details {
     transform: rotate(90deg); }
   .tr-digest .tr-paper .tr-paper-title {
     font-weight: bold; }
+    .tr-digest .tr-paper .tr-paper-title a {
+      color: #222 !important; }
   .tr-digest .tr-paper .tr-paper-authors {
     display: block;
     font-size: 1rem; }

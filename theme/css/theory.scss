@@ -190,6 +190,10 @@ details {
 
     .tr-paper-title {
       font-weight: bold;
+
+      a {
+        color: $primary-color !important;
+      }
     }
 
     .tr-paper-authors {
